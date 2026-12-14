@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "dependencies": {
-    "sandbox": "4.11.1",
+    "sandbox": "^5.2.0",
     "vercel": "65.2.0"
   },
   "overrides": {
